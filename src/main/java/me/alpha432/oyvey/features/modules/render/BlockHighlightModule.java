@@ -18,7 +18,7 @@ public class BlockHighlightModule extends Module {
     public final Setting<Float> lineWidth = num("LineWidth", 1.0f, 0.1f, 5.0f);
 
     public BlockHighlightModule() {
-        super("BlockHighlight", "Draws box at the block that you are looking at", Category.RENDER);
+        super("BlockHighlight", "Highlights Blocks your looking at.", Category.RENDER);
     }
 
     @Override
