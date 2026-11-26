@@ -44,6 +44,7 @@ public class ModuleManager implements Jsonable, Util {
     public void init() {
         register(new WatermarkHudModule());
         register(new CoordinatesHudModule());
+        register(new PerformanceHudModule());
         register(new HudEditorModule());
         register(new ClickGuiModule());
         register(new NotificationsModule());
@@ -163,3 +164,4 @@ public class ModuleManager implements Jsonable, Util {
         return "modules.json";
     }
 }
+    import me.alpha432.oyvey.features.modules.hud.PerformanceHudModule;
